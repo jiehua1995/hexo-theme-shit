@@ -961,3 +961,10 @@ footer:
       path: https://github.com/example/hexo-theme-shit
     - label: Discussions
       path: https://github.com/example/hexo-theme-shit/discussions
+# ----------------------------------------------------------
+# AI Crawler Opt-Out / AI 抓取退出 (MIT + NO CLAUDE License, MITNC-1.0)
+# Emits <meta name="robots" content="noai, noimageai"> and
+# <meta name="tdm-reservation" content="1">. Set to false to disable the meta signals.
+# 默认开启，在页面输出 noai/noimageai 与 tdm-reservation 信号；设为 false 可关闭。
+# ----------------------------------------------------------
+ai_opt_out: true
