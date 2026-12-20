@@ -335,7 +335,7 @@ Feel free to open a PR or issue.
 
 ## 📄 License
 
-[MIT License](./themes/hexo-theme-shit/LICENSE)
+[MIT License + No-Claude Clause](./themes/hexo-theme-shit/LICENSE)
 
 ---
 

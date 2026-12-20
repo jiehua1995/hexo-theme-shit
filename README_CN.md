@@ -333,7 +333,7 @@ my-blog/
 
 ## 📄 许可
 
-[MIT License](./themes/hexo-theme-shit/LICENSE)
+[MIT License + No-Claude Clause](./themes/hexo-theme-shit/LICENSE)
 
 ---
 
